@@ -1,0 +1,241 @@
+/* ====== БАЗОВЫЕ НАСТРОЙКИ ====== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: #F4F7FB;
+    color: #1A1A1A;
+    line-height: 1.6;
+}
+
+/* ====== HEADER ====== */
+
+.header {
+    width: 100%;
+    background: #ffffff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #1A1A1A;
+    font-weight: 500;
+}
+
+.search-btn {
+    background: #2E6CF6;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* ====== HERO ====== */
+
+.hero {
+    background: url('images/aurora.jpg') center/cover no-repeat;
+    padding: 120px 40px;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons a {
+    margin: 0 10px;
+}
+
+/* ====== BUTTONS ====== */
+
+.btn-primary {
+    background: #2E6CF6;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-secondary {
+    border: 2px solid white;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-small {
+    display: inline-block;
+    margin-top: 10px;
+    background: #2E6CF6;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* ====== SECTIONS ====== */
+
+.section {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* ====== CARDS ====== */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    padding: 0 40px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* ====== CATEGORIES ====== */
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+    padding: 0 40px;
+}
+
+.cat {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    font-size: 18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* ====== SEARCH BLOCK ====== */
+
+.search-block {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.search-block input {
+    width: 60%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-right: 10px;
+}
+
+/* ====== ABOUT ====== */
+
+.about {
+    background: #E8F1FF;
+    padding: 60px 40px;
+    border-radius: 12px;
+    margin: 40px;
+}
+
+/* ====== FOOTER ====== */
+
+.footer {
+    background: #1A1A1A;
+    color: white;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer h4 {
+    margin-bottom: 10px;
+}
+
+.footer a {
+    color: #A3D9FF;
+    text-decoration: none;
+}
+
+.copy {
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+    opacity: 0.7;
+}
+
+/* ====== MOBILE ====== */
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .search-block input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
